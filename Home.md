@@ -81,7 +81,7 @@ Chatopera发布的Java SDK的安装方式建议使用Maven，开发者需要在M
 
 # 快速开始
 
-[示例程序](https://github.com/chatopera/chatopera-sample-java)
+通过[示例程序](https://github.com/chatopera/chatopera-sample-java)，开发者可以快速获得一个集成聊天机器人的Java项目，并掌握集成SDK的技能。
 
 # 接口文档
 
