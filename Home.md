@@ -1,5 +1,10 @@
 Welcome to the chatopera-sample-java wiki!
 
+<p align="center">
+  <b>Chatopera开发者平台：809987971， <a href="https://jq.qq.com/?_wv=1027&k=5S51T2a" target="_blank">点击链接加入群聊</a></b><br>
+  <img src="https://user-images.githubusercontent.com/3538629/48062941-7e32c780-e1fe-11e8-9d51-8702de9a16ed.png" width="200">
+</p>
+
 Chatopera聊天机器人开发者平台帮助企业快速获得智能问答服务，关于Chatopera提供的产品详细介绍请参考[官方文档](https://docs.chatopera.com/)。
 
 本文档是针对聊天机器人开发者/企业（以下简称“开发者”）使用Java接入聊天机器人的说明。
