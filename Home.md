@@ -1,4 +1,60 @@
 Welcome to the chatopera-sample-java wiki!
 
+Chatopera聊天机器人开发者平台帮助企业快速获得智能问答服务，关于Chatopera提供的产品详细介绍请参考[官方文档](https://docs.chatopera.com/)。
 
-[Trouble Shooting]()
+本文档是针对聊天机器人开发者/企业（以下简称“开发者”）使用Java接入聊天机器人的说明。
+
+# 项目设置
+Chatopera发布的Java SDK的安装方式建议使用Maven，开发者需要在Maven项目的*pom.xml*中添加如下的信息。
+
+```
+<project>
+...
+    <repositories>
+        <repository>
+            <id>chatopera</id>
+            <name>Chatopera Inc.</name>
+            <url>https://nexus.chatopera.com/repository/maven-public</url>
+            <releases>
+                <enabled>true</enabled>
+            </releases>
+            <snapshots>
+                <enabled>true</enabled>
+            </snapshots>
+        </repository>
+    </repositories>
+</project>
+```
+
+该repository为Chatopera发布的Maven包管理服务，在依赖*com.chatopera.xxx*的包时会从该库下载。
+
+# SDK包描述
+
+在pom.xml中，添加如下包到依赖关系中。
+
+```
+        <dependency>
+            <groupId>com.chatopera.bot</groupId>
+            <artifactId>sdk</artifactId>
+            <version>1.0.1</version>
+        </dependency>
+```
+
+# 接口文档
+
+
+
+
+## 开源许可协议
+
+Copyright (2018) [北京华夏春松科技有限公司](https://www.chatopera.com/)
+
+[Apache License Version 2.0](./LICENSE)
+
+Copyright 2017-2018, [北京华夏春松科技有限公司](https://www.chatopera.com/). All rights reserved. This software and related documentation are provided under a license agreement containing restrictions on use and disclosure and are protected by intellectual property laws. Except as expressly permitted in your license agreement or allowed by law, you may not use, copy, reproduce, translate, broadcast, modify, license, transmit, distribute, exhibit, perform, publish, or display any part, in any form, or by any means. Reverse engineering, disassembly, or decompilation of this software, unless required by law for interoperability, is prohibited.
+
+[![chatoper banner][co-banner-image]][co-url]
+
+[co-banner-image]: https://user-images.githubusercontent.com/3538629/42383104-da925942-8168-11e8-8195-868d5fcec170.png
+[co-url]: https://www.chatopera.com
+
