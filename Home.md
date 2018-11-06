@@ -53,6 +53,14 @@ Chatopera发布的Java SDK的安装方式建议使用Maven，开发者需要在M
 
 # 接口文档
 
+| 版本 | 功能 |
+| --- | --- |
+| 1.0.1 | 提供知识库查询，多轮对话查询，根据用户ID屏蔽用户，取消屏蔽，查看聊天历史记录，查看用户列表等接口。 |
+
+核心类为```com.chatopera.bot.sdk.Chatbot```，请参考下面的Java Docs进一步了解。
+
+[https://chatopera.github.io/chatopera-sample-java/](https://chatopera.github.io/chatopera-sample-java/)
+
 
 
 
