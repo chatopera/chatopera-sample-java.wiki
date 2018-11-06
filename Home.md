@@ -38,7 +38,7 @@ Chatopera发布的Java SDK的安装方式建议使用Maven，开发者需要在M
 在pom.xml中，添加如下包到依赖关系中。
 
 ```
- <dependency>
+        <dependency>
             <groupId>org.apache.commons</groupId>
             <artifactId>commons-lang3</artifactId>
             <version>3.0</version>
