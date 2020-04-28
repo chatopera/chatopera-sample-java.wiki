@@ -96,7 +96,7 @@ Chatopera发布的Java SDK的安装方式建议使用Maven，开发者需要在M
 [https://chatopera.github.io/chatopera-sample-java/](https://chatopera.github.io/chatopera-sample-java/)
 
 
-关于各接口返回值的描述参考[开发者平台文档](https://docs.chatopera.com/chatbot-platform.html)。
+关于各接口返回值的描述参考[开发者平台文档](https://docs.chatopera.com/products/chatbot-platform/index.html)。
 
 ## 开源许可协议
 
