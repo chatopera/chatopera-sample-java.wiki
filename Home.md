@@ -61,6 +61,7 @@ Chatopera发布的Java SDK的安装方式建议使用Maven，开发者需要在M
 | 1.0.1 | 提供知识库查询，多轮对话查询，根据用户ID屏蔽用户，取消屏蔽，查看聊天历史记录，查看用户列表等接口。 |
 | 2.1.0 | 提供知识库管理，意图识别接口，等API |
 | 2.2.0 | 提供心理咨询问答 API，聊天和查询接口。[关于心理问答API的详细介绍](https://docs.chatopera.com/products/psych-assistant/index.html) |
+| 3.0.1 | 提供 `command` 接口，优化接口定义和文档，[升级说明](https://github.com/chatopera/chatopera-sample-java/issues/5) |
 
 核心类为```com.chatopera.bot.sdk.Chatbot```，请参考下面的Java Docs进一步了解。
 
