@@ -42,7 +42,7 @@ Chatopera发布的Java SDK的安装方式建议使用Maven，开发者需要在M
         <dependency>
             <groupId>com.chatopera.bot</groupId>
             <artifactId>sdk</artifactId>
-            <version>3.0.1</version>
+            <version>3.1.1</version>
         </dependency>
 ```
 
@@ -54,7 +54,15 @@ Chatopera发布的Java SDK的安装方式建议使用Maven，开发者需要在M
 
 通过[示例程序](https://github.com/chatopera/chatopera-sample-java)，开发者可以快速获得一个集成聊天机器人的Java项目，并掌握集成SDK的技能。
 
+核心类为```com.chatopera.bot.sdk.Chatbot```，请参考下面的Java Docs进一步了解。
+
+[https://chatopera.github.io/chatopera-sample-java/](https://chatopera.github.io/chatopera-sample-java/)
+
 # 接口文档
+
+关于各接口返回值的描述参考[开发者平台文档](https://docs.chatopera.com/products/chatbot-platform/integration.html)。
+
+# 更新记录
 
 | 版本 | 功能 |
 | --- | --- |
@@ -62,24 +70,6 @@ Chatopera发布的Java SDK的安装方式建议使用Maven，开发者需要在M
 | 2.1.0 | 提供知识库管理，意图识别接口，等API |
 | 2.2.0 | 提供心理咨询问答 API，聊天和查询接口。[关于心理问答API的详细介绍](https://docs.chatopera.com/products/psych-assistant/index.html) |
 | 3.0.1 | 提供 `command` 接口，优化接口定义和文档，[升级说明](https://github.com/chatopera/chatopera-sample-java/issues/5) |
+| 3.1.1 | 返回值，增加分页信息 |
 
-核心类为```com.chatopera.bot.sdk.Chatbot```，请参考下面的Java Docs进一步了解。
-
-[https://chatopera.github.io/chatopera-sample-java/](https://chatopera.github.io/chatopera-sample-java/)
-
-
-关于各接口返回值的描述参考[开发者平台文档](https://docs.chatopera.com/products/chatbot-platform/index.html)。
-
-## 开源许可协议
-
-Copyright (2018) [北京华夏春松科技有限公司](https://www.chatopera.com/)
-
-[Apache License Version 2.0](./LICENSE)
-
-Copyright 2017-2018, [北京华夏春松科技有限公司](https://www.chatopera.com/). All rights reserved. This software and related documentation are provided under a license agreement containing restrictions on use and disclosure and are protected by intellectual property laws. Except as expressly permitted in your license agreement or allowed by law, you may not use, copy, reproduce, translate, broadcast, modify, license, transmit, distribute, exhibit, perform, publish, or display any part, in any form, or by any means. Reverse engineering, disassembly, or decompilation of this software, unless required by law for interoperability, is prohibited.
-
-[![chatoper banner][co-banner-image]][co-url]
-
-[co-banner-image]: https://user-images.githubusercontent.com/3538629/42383104-da925942-8168-11e8-8195-868d5fcec170.png
-[co-url]: https://www.chatopera.com
 
