@@ -1,6 +1,6 @@
-[SDK使用说明](https://github.com/chatopera/chatopera-sample-java/wiki)
+[SDK 使用说明](https://github.com/chatopera/chatopera-sample-java/wiki)
 
-[JavaDoc文档](https://chatopera.github.io/chatopera-sample-java/com/chatopera/bot/sdk/Chatbot.html)
+[JavaDoc 文档](https://chatopera.github.io/chatopera-sample-java/apidocs/)
 
-[Chatopera云服务](https://bot.chatopera.com)
+[Chatopera 云服务](https://bot.chatopera.com)
 
