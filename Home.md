@@ -42,7 +42,7 @@ Chatopera发布的Java SDK的安装方式建议使用Maven，开发者需要在M
         <dependency>
             <groupId>com.chatopera.bot</groupId>
             <artifactId>sdk</artifactId>
-            <version>3.1.1</version>
+            <version>3.3.0</version>
         </dependency>
 ```
 
