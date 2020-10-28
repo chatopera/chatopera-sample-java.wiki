@@ -58,7 +58,7 @@ Chatopera发布的Java SDK的安装方式建议使用Maven，开发者需要在M
 
 核心类为```com.chatopera.bot.sdk.Chatbot```，请参考下面的Java Docs进一步了解。
 
-[https://chatopera.github.io/chatopera-sample-java/](https://chatopera.github.io/chatopera-sample-java/)
+[https://chatopera.github.io/chatopera-sample-java/apidocs/](https://chatopera.github.io/chatopera-sample-java/apidocs/)
 
 关于各接口返回值的描述参考[开发者平台文档](https://docs.chatopera.com/products/chatbot-platform/integration.html)。
 
@@ -66,6 +66,7 @@ Chatopera发布的Java SDK的安装方式建议使用Maven，开发者需要在M
 
 | version | date | changelog |
 | --- | --- | --- |
+| 3.3.0 | 2020-10 |下线心智能接口 |
 | 3.1.1 | 2020-07 |返回值，增加分页信息 |
 | 3.0.1 | 2020-07 | 提供 `command` 接口，优化接口定义和文档，[升级说明](https://github.com/chatopera/chatopera-sample-java/issues/5) |
 | 2.2.0 | 2019-10 | 提供心理咨询问答 API，聊天和查询接口。[关于心理问答API的详细介绍](https://docs.chatopera.com/products/psych-assistant/index.html) |
