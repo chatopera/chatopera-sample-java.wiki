@@ -1,11 +1,5 @@
 Welcome to the chatopera-sample-java wiki!
 
-
-<p align="center">
-  <b>Chatopera开发者平台：809987971， <a href="https://jq.qq.com/?_wv=1027&k=5S51T2a" target="_blank">点击链接加入群聊</a></b><br>
-  <img src="https://user-images.githubusercontent.com/3538629/48105854-0bfcca00-e274-11e8-8eb4-ffb46a2c9179.png" width="200">
-</p>
-
 Chatopera聊天机器人开发者平台帮助企业快速获得智能问答服务，关于Chatopera提供的产品详细介绍请参考[官方文档](https://docs.chatopera.com/)。
 
 本文档是针对聊天机器人开发者/企业（以下简称“开发者”）使用Java接入聊天机器人的说明。
@@ -32,7 +26,7 @@ Chatopera发布的Java SDK的安装方式建议使用Maven，开发者需要在M
 </project>
 ```
 
-该repository为Chatopera发布的Maven包管理服务，在依赖*com.chatopera.xxx*的包时会从该库下载。
+该 repository 为Chatopera发布的Maven包管理服务，在依赖*com.chatopera.xxx*的包时会从该库下载。
 
 # SDK包描述
 
@@ -42,7 +36,7 @@ Chatopera发布的Java SDK的安装方式建议使用Maven，开发者需要在M
         <dependency>
             <groupId>com.chatopera.bot</groupId>
             <artifactId>sdk</artifactId>
-            <version>3.3.0</version>
+            <version>3.5.0</version>
         </dependency>
 ```
 
@@ -66,6 +60,7 @@ Chatopera发布的Java SDK的安装方式建议使用Maven，开发者需要在M
 
 | version | date | changelog |
 | --- | --- | --- |
+| 3.5.0 | 2021-08 | 支持 Chatopera 类管理机器人：创建机器人，获得 client/secret 信息，查询机器人列表，删除机器人 |
 | 3.3.0 | 2020-10 |下线心智能接口 |
 | 3.1.1 | 2020-07 |返回值，增加分页信息 |
 | 3.0.1 | 2020-07 | 提供 `command` 接口，优化接口定义和文档，[升级说明](https://github.com/chatopera/chatopera-sample-java/issues/5) |
