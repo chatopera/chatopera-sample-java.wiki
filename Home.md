@@ -13,9 +13,18 @@ Chatopera聊天机器人开发者平台帮助企业快速获得智能问答服�
 
 ## 添加 JAR 包或使用源码
 
-添加 JAR 包或使用源码方式，安装 Chatopera SDK，直接访问 Chatopera SDK 源码仓库：
+* 添加 JAR 包，安装 Chatopera SDK，访问 SDK 发布地址：https://github.com/chatopera/chatopera-java-sdk/releases/
+
+比如：https://github.com/chatopera/chatopera-java-sdk/releases/tag/3.5.0，下载 JAR 包
+
+![image](https://user-images.githubusercontent.com/3538629/177899610-a2894d34-d0a8-4739-918c-65da95635009.png)
+
+
+* 使用源码，直接访问 Chatopera SDK 源码仓库：
 
 https://github.com/chatopera/chatopera-java-sdk
+
+参考 [src](https://github.com/chatopera/chatopera-java-sdk/tree/master/src) 中的源码。
 
 ## Maven 
 
