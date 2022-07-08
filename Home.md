@@ -9,7 +9,7 @@ Chatopera聊天机器人开发者平台帮助企业快速获得智能问答服�
 可使用三种方式安装：
 * 添加 JAR 包
 * 使用源码
-* Maven
+* 使用 Maven
 
 ## 添加 JAR 包或使用源码
 
@@ -26,7 +26,7 @@ https://github.com/chatopera/chatopera-java-sdk
 
 参考 [src](https://github.com/chatopera/chatopera-java-sdk/tree/master/src) 中的源码。
 
-## Maven 
+## 使用 Maven 
 
 Chatopera发布的Java SDK的安装方式建议使用Maven，开发者需要在Maven项目的*pom.xml*中添加如下的信息。
 
